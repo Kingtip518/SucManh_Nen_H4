@@ -1,5 +1,5 @@
 {
- "cap_nhat": "09:05 30/11/2026",
+ "cap_nhat": "12:05 30/11/2026",
  "nen_4_gio_dong": "09:00 30/11",
  "ma_nen": 1796004000,
  "so_cap_doc_duoc": 28,
@@ -10,77 +10,78 @@
   "manh_dat": false,
   "yeu_dat": false,
   "tien_manh": "JPY",
-  "tien_yeu": "EUR"
+  "tien_yeu": "NZD"
  },
  "suc_manh": [
   {
    "tien": "JPY",
-   "phan_tram": 0.24
+   "phan_tram": 0.11
   },
   {
    "tien": "USD",
-   "phan_tram": 0.14
-  },
-  {
-   "tien": "NZD",
-   "phan_tram": -0.02
-  },
-  {
-   "tien": "CHF",
-   "phan_tram": -0.03
+   "phan_tram": 0.06
   },
   {
    "tien": "CAD",
-   "phan_tram": -0.03
+   "phan_tram": 0.05
   },
   {
    "tien": "GBP",
-   "phan_tram": -0.04
+   "phan_tram": -0.0
   },
   {
    "tien": "AUD",
-   "phan_tram": -0.11
+   "phan_tram": -0.03
+  },
+  {
+   "tien": "CHF",
+   "phan_tram": -0.04
   },
   {
    "tien": "EUR",
-   "phan_tram": -0.15
+   "phan_tram": -0.05
+  },
+  {
+   "tien": "NZD",
+   "phan_tram": -0.11
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
+   "cap": "NZD/JPY",
+   "huong": "BÁN",
+   "chenh": 0.22,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
    "cap": "EUR/JPY",
    "huong": "BÁN",
-   "chenh": 0.4,
+   "chenh": 0.16,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "AUD/JPY",
+   "cap": "NZD/USD",
    "huong": "BÁN",
-   "chenh": 0.36,
+   "chenh": 0.16,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "EUR/USD",
+   "cap": "NZD/CAD",
    "huong": "BÁN",
-   "chenh": 0.29,
+   "chenh": 0.16,
    "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
+   "trang_thai": "Chưa có mô hình đảo chiều",
+   "tin": "CAD 20:30"
   },
   {
-   "cap": "GBP/JPY",
+   "cap": "CHF/JPY",
    "huong": "BÁN",
-   "chenh": 0.28,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "EUR/NZD",
-   "huong": "BÁN",
-   "chenh": 0.14,
+   "chenh": 0.15,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
