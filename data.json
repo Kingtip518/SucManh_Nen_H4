@@ -1,5 +1,5 @@
 {
- "cap_nhat": "17:05 30/11/2026",
+ "cap_nhat": "20:05 30/11/2026",
  "nen_4_gio_dong": "17:00 30/11",
  "ma_nen": 1796032800,
  "so_cap_doc_duoc": 28,
@@ -7,83 +7,83 @@
  "nguong": {
   "manh": 0.3,
   "yeu": -0.3,
-  "manh_dat": false,
-  "yeu_dat": false,
+  "manh_dat": true,
+  "yeu_dat": true,
   "tien_manh": "USD",
-  "tien_yeu": "AUD"
+  "tien_yeu": "NZD"
  },
  "suc_manh": [
   {
    "tien": "USD",
-   "phan_tram": 0.3
+   "phan_tram": 0.33
   },
   {
    "tien": "JPY",
-   "phan_tram": 0.16
+   "phan_tram": 0.27
   },
   {
    "tien": "CAD",
-   "phan_tram": 0.07
-  },
-  {
-   "tien": "GBP",
-   "phan_tram": 0.03
+   "phan_tram": 0.13
   },
   {
    "tien": "EUR",
+   "phan_tram": -0.02
+  },
+  {
+   "tien": "GBP",
    "phan_tram": -0.03
   },
   {
    "tien": "CHF",
-   "phan_tram": -0.09
-  },
-  {
-   "tien": "NZD",
-   "phan_tram": -0.16
+   "phan_tram": -0.08
   },
   {
    "tien": "AUD",
-   "phan_tram": -0.28
+   "phan_tram": -0.27
+  },
+  {
+   "tien": "NZD",
+   "phan_tram": -0.34
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "AUD/USD",
-   "huong": "BÁN",
-   "chenh": 0.58,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
    "cap": "NZD/USD",
    "huong": "BÁN",
-   "chenh": 0.46,
-   "du_nguong": false,
+   "chenh": 0.67,
+   "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "AUD/JPY",
+   "cap": "NZD/JPY",
    "huong": "BÁN",
-   "chenh": 0.45,
-   "du_nguong": false,
+   "chenh": 0.61,
+   "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "AUD/USD",
+   "huong": "BÁN",
+   "chenh": 0.6,
+   "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "NZD/CAD",
+   "huong": "BÁN",
+   "chenh": 0.47,
+   "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều",
+   "tin": "CAD 20:30"
   },
   {
    "cap": "USD/CHF",
    "huong": "MUA",
-   "chenh": 0.39,
-   "du_nguong": false,
+   "chenh": 0.42,
+   "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "AUD/CAD",
-   "huong": "BÁN",
-   "chenh": 0.36,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "CAD 20:30"
   }
  ],
  "canh_bao": [],
