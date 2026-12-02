@@ -1,5 +1,5 @@
 {
- "cap_nhat": "13:05 02/12/2026",
+ "cap_nhat": "16:05 02/12/2026",
  "nen_4_gio_dong": "13:00 02/12",
  "ma_nen": 1796191200,
  "so_cap_doc_duoc": 28,
@@ -10,77 +10,77 @@
   "manh_dat": false,
   "yeu_dat": false,
   "tien_manh": "NZD",
-  "tien_yeu": "GBP"
+  "tien_yeu": "JPY"
  },
  "suc_manh": [
   {
    "tien": "NZD",
-   "phan_tram": 0.19
+   "phan_tram": 0.21
   },
   {
    "tien": "AUD",
-   "phan_tram": 0.04
+   "phan_tram": 0.13
   },
   {
    "tien": "CAD",
-   "phan_tram": 0.01
+   "phan_tram": 0.06
   },
   {
    "tien": "EUR",
-   "phan_tram": -0.02
-  },
-  {
-   "tien": "CHF",
-   "phan_tram": -0.04
-  },
-  {
-   "tien": "JPY",
-   "phan_tram": -0.05
-  },
-  {
-   "tien": "USD",
-   "phan_tram": -0.06
+   "phan_tram": 0.02
   },
   {
    "tien": "GBP",
-   "phan_tram": -0.06
+   "phan_tram": 0.01
+  },
+  {
+   "tien": "USD",
+   "phan_tram": -0.0
+  },
+  {
+   "tien": "CHF",
+   "phan_tram": -0.18
+  },
+  {
+   "tien": "JPY",
+   "phan_tram": -0.25
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "GBP/NZD",
-   "huong": "BÁN",
-   "chenh": 0.26,
+   "cap": "NZD/JPY",
+   "huong": "MUA",
+   "chenh": 0.47,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "NZD/CHF",
+   "huong": "MUA",
+   "chenh": 0.39,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "AUD/JPY",
+   "huong": "MUA",
+   "chenh": 0.38,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "CAD/JPY",
+   "huong": "MUA",
+   "chenh": 0.32,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "NZD/USD",
    "huong": "MUA",
-   "chenh": 0.26,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "NZD/JPY",
-   "huong": "MUA",
-   "chenh": 0.25,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "GBP/AUD",
-   "huong": "BÁN",
-   "chenh": 0.1,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "GBP/CAD",
-   "huong": "BÁN",
-   "chenh": 0.08,
+   "chenh": 0.22,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
@@ -106,7 +106,7 @@
    "ten": "Chỉ số giá tiêu dùng (lạm phát) (so với tháng trước)",
    "du_bao": "-0.2%",
    "ky_truoc": "0.2%",
-   "da_ra": false
+   "da_ra": true
   }
  ]
 }
