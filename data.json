@@ -1,13 +1,13 @@
 {
- "cap_nhat": "04:05 04/12/2026",
- "nen_4_gio_dong": "01:00 04/12",
- "ma_nen": 1796320800,
+ "cap_nhat": "05:05 04/12/2026",
+ "nen_4_gio_dong": "05:00 04/12",
+ "ma_nen": 1796335200,
  "so_cap_doc_duoc": 28,
- "cach_do": "từ giá mở cửa ngày",
+ "cach_do": "cả ngày hôm trước",
  "nguong": {
   "manh": 0.3,
   "yeu": -0.3,
-  "manh_dat": true,
+  "manh_dat": false,
   "yeu_dat": true,
   "tien_manh": "USD",
   "tien_yeu": "NZD"
@@ -15,19 +15,19 @@
  "suc_manh": [
   {
    "tien": "USD",
-   "phan_tram": 0.32
+   "phan_tram": 0.3
   },
   {
    "tien": "JPY",
-   "phan_tram": 0.25
+   "phan_tram": 0.24
   },
   {
    "tien": "EUR",
-   "phan_tram": 0.09
+   "phan_tram": 0.08
   },
   {
    "tien": "CAD",
-   "phan_tram": 0.01
+   "phan_tram": 0.02
   },
   {
    "tien": "AUD",
@@ -39,11 +39,11 @@
   },
   {
    "tien": "CHF",
-   "phan_tram": -0.13
+   "phan_tram": -0.14
   },
   {
    "tien": "NZD",
-   "phan_tram": -0.47
+   "phan_tram": -0.43
   }
  ],
  "dat": [],
@@ -52,37 +52,40 @@
   {
    "cap": "NZD/USD",
    "huong": "BÁN",
-   "chenh": 0.79,
+   "chenh": 0.72,
    "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều"
+   "trang_thai": "Chưa có mô hình đảo chiều",
+   "tin": "USD 20:30"
   },
   {
    "cap": "NZD/JPY",
    "huong": "BÁN",
-   "chenh": 0.72,
+   "chenh": 0.67,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "EUR/NZD",
    "huong": "MUA",
-   "chenh": 0.56,
+   "chenh": 0.51,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "USD/CHF",
    "huong": "MUA",
-   "chenh": 0.44,
-   "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều"
+   "chenh": 0.43,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều",
+   "tin": "USD 20:30"
   },
   {
    "cap": "GBP/USD",
    "huong": "BÁN",
-   "chenh": 0.4,
-   "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều"
+   "chenh": 0.37,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều",
+   "tin": "USD 20:30"
   }
  ],
  "canh_bao": [],
@@ -91,5 +94,46 @@
   "so_nen_gan_nhat": 3,
   "so_nen_muc_tieu": 20
  },
- "tin_cao": []
+ "tin_cao": [
+  {
+   "gio": "20:30",
+   "tien": "CAD",
+   "ten": "Thay đổi số việc làm",
+   "du_bao": "19.2K",
+   "ky_truoc": "-4.7K",
+   "da_ra": false
+  },
+  {
+   "gio": "20:30",
+   "tien": "CAD",
+   "ten": "Tỷ lệ thất nghiệp",
+   "du_bao": "6.7%",
+   "ky_truoc": "6.7%",
+   "da_ra": false
+  },
+  {
+   "gio": "20:30",
+   "tien": "USD",
+   "ten": "Thu nhập bình quân theo giờ (so với tháng trước)",
+   "du_bao": "0.3%",
+   "ky_truoc": "0.4%",
+   "da_ra": false
+  },
+  {
+   "gio": "20:30",
+   "tien": "USD",
+   "ten": "Bảng lương phi nông nghiệp",
+   "du_bao": "92K",
+   "ky_truoc": "165K",
+   "da_ra": false
+  },
+  {
+   "gio": "20:30",
+   "tien": "USD",
+   "ten": "Tỷ lệ thất nghiệp",
+   "du_bao": "4.1%",
+   "ky_truoc": "4.1%",
+   "da_ra": false
+  }
+ ]
 }
