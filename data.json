@@ -1,5 +1,5 @@
 {
- "cap_nhat": "21:05 04/12/2026",
+ "cap_nhat": "00:05 05/12/2026",
  "nen_4_gio_dong": "21:00 04/12",
  "ma_nen": 1796392800,
  "so_cap_doc_duoc": 28,
@@ -15,27 +15,27 @@
  "suc_manh": [
   {
    "tien": "CAD",
-   "phan_tram": 0.42
-  },
-  {
-   "tien": "EUR",
-   "phan_tram": 0.13
-  },
-  {
-   "tien": "JPY",
-   "phan_tram": 0.12
+   "phan_tram": 0.43
   },
   {
    "tien": "GBP",
-   "phan_tram": 0.09
+   "phan_tram": 0.21
+  },
+  {
+   "tien": "EUR",
+   "phan_tram": 0.16
+  },
+  {
+   "tien": "JPY",
+   "phan_tram": 0.07
   },
   {
    "tien": "CHF",
-   "phan_tram": 0.08
+   "phan_tram": 0.04
   },
   {
    "tien": "USD",
-   "phan_tram": -0.05
+   "phan_tram": -0.09
   },
   {
    "tien": "NZD",
@@ -43,7 +43,7 @@
   },
   {
    "tien": "AUD",
-   "phan_tram": -0.58
+   "phan_tram": -0.61
   }
  ],
  "dat": [
@@ -54,11 +54,11 @@
    "huong": "BÁN",
    "mo_hinh": "nhấn chìm giảm + đỉnh nhíp",
    "gio_nen": "21:00 04/12",
-   "chenh": 0.46,
-   "gia": 1.42033,
+   "chenh": 0.52,
+   "gia": 1.41962,
    "cat_lo": 1.42912,
    "muc_tieu": 1.4171,
-   "loi_lo": 0.4,
+   "loi_lo": 0.3,
    "gia_cho": 1.42431,
    "nen": [
     [
@@ -372,9 +372,9 @@
     [
      1796407200,
      1.41992,
-     1.42062,
-     1.4192,
-     1.42033
+     1.42261,
+     1.4184,
+     1.41962
     ]
    ],
    "chi_so_mh": 43,
@@ -387,35 +387,35 @@
   {
    "cap": "AUD/CAD",
    "huong": "BÁN",
-   "chenh": 0.99,
+   "chenh": 1.04,
+   "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "GBP/AUD",
+   "huong": "MUA",
+   "chenh": 0.82,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "EUR/AUD",
    "huong": "MUA",
-   "chenh": 0.71,
-   "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "AUD/JPY",
-   "huong": "BÁN",
-   "chenh": 0.7,
+   "chenh": 0.77,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "NZD/CAD",
    "huong": "BÁN",
-   "chenh": 0.64,
+   "chenh": 0.65,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "USD/CAD",
    "huong": "BÁN",
-   "chenh": 0.46,
+   "chenh": 0.52,
    "du_nguong": true,
    "trang_thai": "nhấn chìm giảm + đỉnh nhíp"
   }
