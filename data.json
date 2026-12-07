@@ -1,5 +1,5 @@
 {
- "cap_nhat": "21:05 07/12/2026",
+ "cap_nhat": "00:05 08/12/2026",
  "nen_4_gio_dong": "21:00 07/12",
  "ma_nen": 1796652000,
  "so_cap_doc_duoc": 28,
@@ -7,82 +7,82 @@
  "nguong": {
   "manh": 0.3,
   "yeu": -0.3,
-  "manh_dat": false,
+  "manh_dat": true,
   "yeu_dat": false,
   "tien_manh": "EUR",
-  "tien_yeu": "GBP"
+  "tien_yeu": "CAD"
  },
  "suc_manh": [
   {
    "tien": "EUR",
-   "phan_tram": 0.3
+   "phan_tram": 0.33
   },
   {
    "tien": "NZD",
-   "phan_tram": 0.25
+   "phan_tram": 0.27
   },
   {
    "tien": "JPY",
-   "phan_tram": 0.04
-  },
-  {
-   "tien": "CAD",
-   "phan_tram": -0.07
+   "phan_tram": 0.09
   },
   {
    "tien": "CHF",
-   "phan_tram": -0.09
-  },
-  {
-   "tien": "AUD",
-   "phan_tram": -0.12
-  },
-  {
-   "tien": "USD",
-   "phan_tram": -0.15
+   "phan_tram": -0.01
   },
   {
    "tien": "GBP",
-   "phan_tram": -0.16
+   "phan_tram": -0.06
+  },
+  {
+   "tien": "AUD",
+   "phan_tram": -0.13
+  },
+  {
+   "tien": "USD",
+   "phan_tram": -0.2
+  },
+  {
+   "tien": "CAD",
+   "phan_tram": -0.29
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "EUR/GBP",
+   "cap": "EUR/CAD",
    "huong": "MUA",
-   "chenh": 0.46,
+   "chenh": 0.62,
+   "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "NZD/CAD",
+   "huong": "MUA",
+   "chenh": 0.56,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "EUR/USD",
    "huong": "MUA",
-   "chenh": 0.44,
-   "du_nguong": false,
+   "chenh": 0.53,
+   "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "EUR/AUD",
    "huong": "MUA",
-   "chenh": 0.41,
-   "du_nguong": false,
+   "chenh": 0.46,
+   "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "GBP/NZD",
+   "cap": "CAD/JPY",
    "huong": "BÁN",
-   "chenh": 0.41,
+   "chenh": 0.38,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "GBP/JPY",
-   "huong": "BÁN",
-   "chenh": 0.2,
-   "du_nguong": false,
-   "trang_thai": "nhấn chìm giảm + đỉnh nhíp + quét đỉnh"
   }
  ],
  "canh_bao": [],
