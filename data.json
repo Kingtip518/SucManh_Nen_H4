@@ -1,5 +1,5 @@
 {
- "cap_nhat": "17:05 07/12/2026",
+ "cap_nhat": "20:05 07/12/2026",
  "nen_4_gio_dong": "17:00 07/12",
  "ma_nen": 1796637600,
  "so_cap_doc_duoc": 28,
@@ -10,80 +10,80 @@
   "manh_dat": false,
   "yeu_dat": false,
   "tien_manh": "NZD",
-  "tien_yeu": "USD"
+  "tien_yeu": "GBP"
  },
  "suc_manh": [
   {
    "tien": "NZD",
-   "phan_tram": 0.27
+   "phan_tram": 0.26
   },
   {
    "tien": "EUR",
-   "phan_tram": 0.13
-  },
-  {
-   "tien": "CHF",
-   "phan_tram": 0.05
-  },
-  {
-   "tien": "AUD",
-   "phan_tram": 0.02
+   "phan_tram": 0.25
   },
   {
    "tien": "JPY",
-   "phan_tram": -0.02
+   "phan_tram": 0.05
+  },
+  {
+   "tien": "CHF",
+   "phan_tram": 0.0
   },
   {
    "tien": "CAD",
-   "phan_tram": -0.09
+   "phan_tram": -0.1
   },
   {
-   "tien": "GBP",
-   "phan_tram": -0.13
+   "tien": "AUD",
+   "phan_tram": -0.11
   },
   {
    "tien": "USD",
-   "phan_tram": -0.23
+   "phan_tram": -0.15
+  },
+  {
+   "tien": "GBP",
+   "phan_tram": -0.2
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "NZD/USD",
-   "huong": "MUA",
-   "chenh": 0.51,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
    "cap": "GBP/NZD",
    "huong": "BÁN",
-   "chenh": 0.4,
+   "chenh": 0.46,
    "du_nguong": false,
    "trang_thai": "phá giả nến mẹ"
   },
   {
-   "cap": "EUR/USD",
+   "cap": "EUR/GBP",
    "huong": "MUA",
-   "chenh": 0.37,
+   "chenh": 0.44,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "EUR 20:30"
   },
   {
-   "cap": "NZD/CAD",
+   "cap": "NZD/USD",
    "huong": "MUA",
-   "chenh": 0.36,
+   "chenh": 0.41,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "USD/CHF",
+   "cap": "AUD/NZD",
    "huong": "BÁN",
-   "chenh": 0.28,
+   "chenh": 0.37,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "GBP/JPY",
+   "huong": "BÁN",
+   "chenh": 0.25,
+   "du_nguong": false,
+   "trang_thai": "nhấn chìm giảm + đỉnh nhíp + quét đỉnh"
   }
  ],
  "canh_bao": [],
