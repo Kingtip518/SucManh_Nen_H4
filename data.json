@@ -1,5 +1,5 @@
 {
- "cap_nhat": "01:05 10/12/2026",
+ "cap_nhat": "04:05 10/12/2026",
  "nen_4_gio_dong": "01:00 10/12",
  "ma_nen": 1796839200,
  "so_cap_doc_duoc": 28,
@@ -15,35 +15,35 @@
  "suc_manh": [
   {
    "tien": "NZD",
-   "phan_tram": 0.32
+   "phan_tram": 0.34
   },
   {
    "tien": "AUD",
-   "phan_tram": 0.3
+   "phan_tram": 0.22
   },
   {
    "tien": "GBP",
-   "phan_tram": 0.17
-  },
-  {
-   "tien": "CHF",
-   "phan_tram": 0.08
+   "phan_tram": 0.21
   },
   {
    "tien": "EUR",
-   "phan_tram": 0.05
+   "phan_tram": 0.16
+  },
+  {
+   "tien": "CHF",
+   "phan_tram": 0.15
   },
   {
    "tien": "USD",
-   "phan_tram": -0.06
+   "phan_tram": -0.13
   },
   {
    "tien": "JPY",
-   "phan_tram": -0.41
+   "phan_tram": -0.44
   },
   {
    "tien": "CAD",
-   "phan_tram": -0.45
+   "phan_tram": -0.51
   }
  ],
  "dat": [],
@@ -52,19 +52,19 @@
   {
    "cap": "NZD/CAD",
    "huong": "MUA",
+   "chenh": 0.85,
+   "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "NZD/JPY",
+   "huong": "MUA",
    "chenh": 0.78,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "AUD/CAD",
-   "huong": "MUA",
-   "chenh": 0.75,
-   "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "NZD/JPY",
    "huong": "MUA",
    "chenh": 0.73,
    "du_nguong": true,
@@ -73,17 +73,16 @@
   {
    "cap": "GBP/CAD",
    "huong": "MUA",
-   "chenh": 0.62,
+   "chenh": 0.71,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "NZD/USD",
    "huong": "MUA",
-   "chenh": 0.38,
+   "chenh": 0.47,
    "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "USD 02:00, USD 02:30"
+   "trang_thai": "Chưa có mô hình đảo chiều"
   }
  ],
  "canh_bao": [],
@@ -155,7 +154,7 @@
    "ten": "Quyết định lãi suất của Fed",
    "du_bao": "4.25%",
    "ky_truoc": "4.00%",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "02:00",
@@ -163,7 +162,7 @@
    "ten": "FOMC Economic Projections",
    "du_bao": "",
    "ky_truoc": "",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "02:00",
@@ -171,7 +170,7 @@
    "ten": "FOMC Statement",
    "du_bao": "",
    "ky_truoc": "",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "02:30",
@@ -179,7 +178,7 @@
    "ten": "Họp báo",
    "du_bao": "",
    "ky_truoc": "",
-   "da_ra": false
+   "da_ra": true
   }
  ]
 }
