@@ -1,92 +1,91 @@
 {
- "cap_nhat": "05:05 09/12/2026",
+ "cap_nhat": "08:05 09/12/2026",
  "nen_4_gio_dong": "05:00 09/12",
  "ma_nen": 1796767200,
  "so_cap_doc_duoc": 28,
- "cach_do": "cả ngày hôm trước",
+ "cach_do": "từ giá mở cửa ngày",
  "nguong": {
   "manh": 0.3,
   "yeu": -0.3,
   "manh_dat": true,
-  "yeu_dat": true,
+  "yeu_dat": false,
   "tien_manh": "NZD",
-  "tien_yeu": "CHF"
+  "tien_yeu": "JPY"
  },
  "suc_manh": [
   {
    "tien": "NZD",
-   "phan_tram": 0.3
-  },
-  {
-   "tien": "GBP",
-   "phan_tram": 0.22
-  },
-  {
-   "tien": "CAD",
-   "phan_tram": 0.05
-  },
-  {
-   "tien": "USD",
-   "phan_tram": 0.05
-  },
-  {
-   "tien": "EUR",
-   "phan_tram": -0.02
+   "phan_tram": 0.54
   },
   {
    "tien": "AUD",
-   "phan_tram": -0.02
+   "phan_tram": 0.07
   },
   {
-   "tien": "JPY",
-   "phan_tram": -0.22
+   "tien": "GBP",
+   "phan_tram": -0.04
+  },
+  {
+   "tien": "USD",
+   "phan_tram": -0.05
+  },
+  {
+   "tien": "CAD",
+   "phan_tram": -0.06
+  },
+  {
+   "tien": "EUR",
+   "phan_tram": -0.07
   },
   {
    "tien": "CHF",
-   "phan_tram": -0.37
+   "phan_tram": -0.15
+  },
+  {
+   "tien": "JPY",
+   "phan_tram": -0.23
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "NZD/CHF",
+   "cap": "NZD/JPY",
    "huong": "MUA",
-   "chenh": 0.67,
+   "chenh": 0.77,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "NZD 08:00, NZD 09:00"
+   "tin": "NZD 09:00"
   },
   {
-   "cap": "GBP/CHF",
+   "cap": "NZD/CHF",
    "huong": "MUA",
-   "chenh": 0.59,
+   "chenh": 0.69,
    "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều",
+   "tin": "NZD 09:00"
+  },
+  {
+   "cap": "EUR/NZD",
+   "huong": "BÁN",
+   "chenh": 0.61,
+   "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều",
+   "tin": "NZD 09:00"
+  },
+  {
+   "cap": "AUD/JPY",
+   "huong": "MUA",
+   "chenh": 0.3,
+   "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "NZD/JPY",
+   "cap": "GBP/JPY",
    "huong": "MUA",
-   "chenh": 0.52,
-   "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "NZD 08:00, NZD 09:00"
-  },
-  {
-   "cap": "CAD/CHF",
-   "huong": "MUA",
-   "chenh": 0.42,
-   "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "CAD 21:45, CAD 22:30"
-  },
-  {
-   "cap": "AUD/NZD",
-   "huong": "BÁN",
-   "chenh": 0.33,
-   "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "NZD 08:00, NZD 09:00"
+   "chenh": 0.19,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
   }
  ],
  "canh_bao": [],
@@ -102,7 +101,7 @@
    "ten": "Quyết định lãi suất",
    "du_bao": "3.00%",
    "ky_truoc": "2.75%",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "08:00",
@@ -110,7 +109,7 @@
    "ten": "Tuyên bố chính sách tiền tệ",
    "du_bao": "",
    "ky_truoc": "",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "08:00",
@@ -118,7 +117,7 @@
    "ten": "Tuyên bố lãi suất",
    "du_bao": "",
    "ky_truoc": "",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "09:00",
