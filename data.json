@@ -1,5 +1,5 @@
 {
- "cap_nhat": "21:05 09/12/2026",
+ "cap_nhat": "00:05 10/12/2026",
  "nen_4_gio_dong": "21:00 09/12",
  "ma_nen": 1796824800,
  "so_cap_doc_duoc": 28,
@@ -7,84 +7,83 @@
  "nguong": {
   "manh": 0.3,
   "yeu": -0.3,
-  "manh_dat": false,
+  "manh_dat": true,
   "yeu_dat": true,
-  "tien_manh": "NZD",
-  "tien_yeu": "JPY"
+  "tien_manh": "AUD",
+  "tien_yeu": "CAD"
  },
  "suc_manh": [
   {
+   "tien": "AUD",
+   "phan_tram": 0.34
+  },
+  {
    "tien": "NZD",
-   "phan_tram": 0.28
+   "phan_tram": 0.33
   },
   {
    "tien": "GBP",
-   "phan_tram": 0.19
-  },
-  {
-   "tien": "AUD",
-   "phan_tram": 0.18
-  },
-  {
-   "tien": "EUR",
-   "phan_tram": 0.09
+   "phan_tram": 0.14
   },
   {
    "tien": "CHF",
-   "phan_tram": 0.01
+   "phan_tram": 0.11
   },
   {
-   "tien": "CAD",
-   "phan_tram": -0.05
+   "tien": "EUR",
+   "phan_tram": 0.06
   },
   {
    "tien": "USD",
-   "phan_tram": -0.13
+   "phan_tram": -0.08
   },
   {
    "tien": "JPY",
-   "phan_tram": -0.55
+   "phan_tram": -0.43
+  },
+  {
+   "tien": "CAD",
+   "phan_tram": -0.48
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "NZD/JPY",
+   "cap": "AUD/CAD",
    "huong": "MUA",
-   "chenh": 0.83,
+   "chenh": 0.81,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "GBP/JPY",
+   "cap": "NZD/CAD",
    "huong": "MUA",
-   "chenh": 0.74,
+   "chenh": 0.81,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "AUD/JPY",
    "huong": "MUA",
-   "chenh": 0.73,
+   "chenh": 0.76,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "NZD/USD",
+   "cap": "GBP/CAD",
    "huong": "MUA",
-   "chenh": 0.41,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "USD 02:00, USD 02:30"
+   "chenh": 0.62,
+   "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "NZD/CAD",
+   "cap": "AUD/USD",
    "huong": "MUA",
-   "chenh": 0.33,
-   "du_nguong": false,
+   "chenh": 0.41,
+   "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "CAD 21:45, CAD 22:30"
+   "tin": "USD 02:00, USD 02:30"
   }
  ],
  "canh_bao": [],
@@ -132,7 +131,7 @@
    "ten": "Tuyên bố lãi suất",
    "du_bao": "",
    "ky_truoc": "",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "21:45",
@@ -140,7 +139,7 @@
    "ten": "Quyết định lãi suất",
    "du_bao": "2.75%",
    "ky_truoc": "2.50%",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "22:30",
@@ -148,7 +147,7 @@
    "ten": "Họp báo",
    "du_bao": "",
    "ky_truoc": "",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "02:00",
