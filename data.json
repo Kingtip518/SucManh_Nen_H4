@@ -1,7 +1,7 @@
 {
- "cap_nhat": "12:05 10/12/2026",
- "nen_4_gio_dong": "09:00 10/12",
- "ma_nen": 1796868000,
+ "cap_nhat": "13:05 10/12/2026",
+ "nen_4_gio_dong": "13:00 10/12",
+ "ma_nen": 1796882400,
  "so_cap_doc_duoc": 28,
  "cach_do": "từ giá mở cửa ngày",
  "nguong": {
@@ -15,19 +15,19 @@
  "suc_manh": [
   {
    "tien": "CHF",
-   "phan_tram": 0.13
-  },
-  {
-   "tien": "USD",
-   "phan_tram": 0.1
+   "phan_tram": 0.16
   },
   {
    "tien": "JPY",
-   "phan_tram": 0.08
+   "phan_tram": 0.06
   },
   {
    "tien": "CAD",
-   "phan_tram": 0.04
+   "phan_tram": 0.06
+  },
+  {
+   "tien": "USD",
+   "phan_tram": 0.05
   },
   {
    "tien": "GBP",
@@ -35,7 +35,7 @@
   },
   {
    "tien": "EUR",
-   "phan_tram": -0.05
+   "phan_tram": -0.04
   },
   {
    "tien": "AUD",
@@ -52,38 +52,37 @@
   {
    "cap": "NZD/CHF",
    "huong": "BÁN",
-   "chenh": 0.31,
+   "chenh": 0.33,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "CHF 15:30, CHF 16:00"
   },
   {
-   "cap": "NZD/USD",
-   "huong": "BÁN",
-   "chenh": 0.28,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "USD 20:30"
-  },
-  {
-   "cap": "NZD/JPY",
-   "huong": "BÁN",
-   "chenh": 0.26,
-   "du_nguong": false,
-   "trang_thai": "sao hôm"
-  },
-  {
    "cap": "AUD/CHF",
    "huong": "BÁN",
-   "chenh": 0.23,
+   "chenh": 0.26,
    "du_nguong": false,
    "trang_thai": "nhấn chìm giảm",
    "tin": "CHF 15:30, CHF 16:00"
   },
   {
+   "cap": "NZD/CAD",
+   "huong": "BÁN",
+   "chenh": 0.24,
+   "du_nguong": false,
+   "trang_thai": "nhấn chìm giảm + đỉnh nhíp"
+  },
+  {
+   "cap": "NZD/JPY",
+   "huong": "BÁN",
+   "chenh": 0.24,
+   "du_nguong": false,
+   "trang_thai": "sao hôm"
+  },
+  {
    "cap": "EUR/CHF",
    "huong": "BÁN",
-   "chenh": 0.18,
+   "chenh": 0.19,
    "du_nguong": false,
    "trang_thai": "sao băng",
    "tin": "CHF 15:30, CHF 16:00"
