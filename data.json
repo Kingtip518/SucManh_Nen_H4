@@ -1,5 +1,5 @@
 {
- "cap_nhat": "09:05 11/12/2026",
+ "cap_nhat": "12:05 11/12/2026",
  "nen_4_gio_dong": "09:00 11/12",
  "ma_nen": 1796954400,
  "so_cap_doc_duoc": 28,
@@ -9,17 +9,17 @@
   "yeu": -0.3,
   "manh_dat": false,
   "yeu_dat": false,
-  "tien_manh": "CHF",
+  "tien_manh": "EUR",
   "tien_yeu": "AUD"
  },
  "suc_manh": [
   {
-   "tien": "CHF",
+   "tien": "EUR",
    "phan_tram": 0.15
   },
   {
-   "tien": "EUR",
-   "phan_tram": 0.11
+   "tien": "CHF",
+   "phan_tram": 0.08
   },
   {
    "tien": "NZD",
@@ -27,60 +27,60 @@
   },
   {
    "tien": "GBP",
-   "phan_tram": -0.01
-  },
-  {
-   "tien": "CAD",
-   "phan_tram": -0.01
-  },
-  {
-   "tien": "JPY",
-   "phan_tram": -0.05
+   "phan_tram": 0.01
   },
   {
    "tien": "USD",
-   "phan_tram": -0.07
+   "phan_tram": -0.0
+  },
+  {
+   "tien": "JPY",
+   "phan_tram": -0.04
+  },
+  {
+   "tien": "CAD",
+   "phan_tram": -0.05
   },
   {
    "tien": "AUD",
-   "phan_tram": -0.12
+   "phan_tram": -0.17
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
+   "cap": "EUR/AUD",
+   "huong": "MUA",
+   "chenh": 0.32,
+   "du_nguong": false,
+   "trang_thai": "nhấn chìm tăng"
+  },
+  {
    "cap": "AUD/CHF",
    "huong": "BÁN",
-   "chenh": 0.27,
+   "chenh": 0.25,
    "du_nguong": false,
    "trang_thai": "nhấn chìm giảm + sao hôm"
   },
   {
-   "cap": "EUR/AUD",
-   "huong": "MUA",
-   "chenh": 0.23,
-   "du_nguong": false,
-   "trang_thai": "búa"
-  },
-  {
-   "cap": "USD/CHF",
-   "huong": "BÁN",
-   "chenh": 0.22,
-   "du_nguong": false,
-   "trang_thai": "nhấn chìm giảm"
-  },
-  {
-   "cap": "CHF/JPY",
+   "cap": "EUR/CAD",
    "huong": "MUA",
    "chenh": 0.21,
    "du_nguong": false,
-   "trang_thai": "nhấn chìm tăng + đáy nhíp"
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "EUR/JPY",
+   "huong": "MUA",
+   "chenh": 0.2,
+   "du_nguong": false,
+   "trang_thai": "xuyên đâm + quét đáy"
   },
   {
    "cap": "AUD/NZD",
    "huong": "BÁN",
-   "chenh": 0.13,
+   "chenh": 0.18,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
