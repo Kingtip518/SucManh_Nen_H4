@@ -1,5 +1,5 @@
 {
- "cap_nhat": "13:05 15/12/2026",
+ "cap_nhat": "16:05 15/12/2026",
  "nen_4_gio_dong": "13:00 15/12",
  "ma_nen": 1797314400,
  "so_cap_doc_duoc": 28,
@@ -10,78 +10,78 @@
   "manh_dat": false,
   "yeu_dat": false,
   "tien_manh": "NZD",
-  "tien_yeu": "CHF"
+  "tien_yeu": "GBP"
  },
  "suc_manh": [
   {
    "tien": "NZD",
-   "phan_tram": 0.14
+   "phan_tram": 0.1
   },
   {
    "tien": "USD",
-   "phan_tram": 0.05
+   "phan_tram": 0.04
   },
   {
-   "tien": "AUD",
-   "phan_tram": 0.03
-  },
-  {
-   "tien": "GBP",
-   "phan_tram": 0.02
-  },
-  {
-   "tien": "JPY",
-   "phan_tram": -0.03
+   "tien": "CHF",
+   "phan_tram": 0.04
   },
   {
    "tien": "EUR",
-   "phan_tram": -0.03
+   "phan_tram": -0.0
+  },
+  {
+   "tien": "JPY",
+   "phan_tram": -0.02
   },
   {
    "tien": "CAD",
    "phan_tram": -0.03
   },
   {
-   "tien": "CHF",
-   "phan_tram": -0.15
+   "tien": "AUD",
+   "phan_tram": -0.05
+  },
+  {
+   "tien": "GBP",
+   "phan_tram": -0.08
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "NZD/CHF",
-   "huong": "MUA",
-   "chenh": 0.3,
+   "cap": "GBP/NZD",
+   "huong": "BÁN",
+   "chenh": 0.17,
    "du_nguong": false,
-   "trang_thai": "nhấn chìm tăng"
+   "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "USD/CHF",
+   "cap": "AUD/NZD",
+   "huong": "BÁN",
+   "chenh": 0.15,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "NZD/CAD",
    "huong": "MUA",
-   "chenh": 0.2,
+   "chenh": 0.13,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "GBP/USD",
+   "huong": "BÁN",
+   "chenh": 0.12,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "USD 20:30"
   },
   {
-   "cap": "AUD/CHF",
-   "huong": "MUA",
-   "chenh": 0.18,
-   "du_nguong": false,
-   "trang_thai": "nhấn chìm tăng + sao mai"
-  },
-  {
-   "cap": "NZD/CAD",
-   "huong": "MUA",
-   "chenh": 0.18,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "EUR/NZD",
+   "cap": "GBP/CHF",
    "huong": "BÁN",
-   "chenh": 0.17,
+   "chenh": 0.12,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
@@ -99,7 +99,7 @@
    "ten": "Tỷ lệ thất nghiệp",
    "du_bao": "4.6%",
    "ky_truoc": "4.6%",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "20:30",
