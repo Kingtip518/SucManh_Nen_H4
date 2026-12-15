@@ -1,5 +1,5 @@
 {
- "cap_nhat": "01:05 16/12/2026",
+ "cap_nhat": "04:05 16/12/2026",
  "nen_4_gio_dong": "01:00 16/12",
  "ma_nen": 1797357600,
  "so_cap_doc_duoc": 28,
@@ -8,42 +8,42 @@
   "manh": 0.3,
   "yeu": -0.3,
   "manh_dat": true,
-  "yeu_dat": false,
+  "yeu_dat": true,
   "tien_manh": "NZD",
   "tien_yeu": "AUD"
  },
  "suc_manh": [
   {
    "tien": "NZD",
-   "phan_tram": 0.32
+   "phan_tram": 0.37
   },
   {
    "tien": "EUR",
-   "phan_tram": 0.25
+   "phan_tram": 0.28
   },
   {
    "tien": "CAD",
-   "phan_tram": 0.02
-  },
-  {
-   "tien": "GBP",
    "phan_tram": -0.0
   },
   {
+   "tien": "GBP",
+   "phan_tram": -0.03
+  },
+  {
    "tien": "USD",
-   "phan_tram": -0.1
+   "phan_tram": -0.03
   },
   {
    "tien": "JPY",
-   "phan_tram": -0.11
+   "phan_tram": -0.07
   },
   {
    "tien": "CHF",
-   "phan_tram": -0.13
+   "phan_tram": -0.17
   },
   {
    "tien": "AUD",
-   "phan_tram": -0.26
+   "phan_tram": -0.34
   }
  ],
  "dat": [
@@ -55,7 +55,7 @@
    "mo_hinh": "búa",
    "gio_nen": "17:00 15/12",
    "chenh": 0.43,
-   "gia": 86.794,
+   "gia": 86.786,
    "cat_lo": 86.177,
    "muc_tieu": 87.138,
    "loi_lo": 0.6,
@@ -336,7 +336,7 @@
     ],
     [
      1797300000,
-     86.45,
+     86.39,
      86.596,
      86.208,
      86.464
@@ -372,9 +372,9 @@
     [
      1797372000,
      86.76,
-     86.8,
-     86.717,
-     86.794
+     86.86,
+     86.715,
+     86.786
     ]
    ],
    "chi_so_mh": 41,
@@ -387,21 +387,21 @@
   {
    "cap": "AUD/NZD",
    "huong": "BÁN",
-   "chenh": 0.58,
+   "chenh": 0.71,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "EUR/AUD",
    "huong": "MUA",
-   "chenh": 0.51,
-   "du_nguong": false,
+   "chenh": 0.62,
+   "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "NZD/CHF",
    "huong": "MUA",
-   "chenh": 0.45,
+   "chenh": 0.54,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
@@ -415,8 +415,8 @@
   {
    "cap": "AUD/CAD",
    "huong": "BÁN",
-   "chenh": 0.28,
-   "du_nguong": false,
+   "chenh": 0.34,
+   "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
  ],
