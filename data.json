@@ -1,5 +1,5 @@
 {
- "cap_nhat": "13:05 16/12/2026",
+ "cap_nhat": "16:05 16/12/2026",
  "nen_4_gio_dong": "13:00 16/12",
  "ma_nen": 1797400800,
  "so_cap_doc_duoc": 28,
@@ -7,7 +7,7 @@
  "nguong": {
   "manh": 0.3,
   "yeu": -0.3,
-  "manh_dat": false,
+  "manh_dat": true,
   "yeu_dat": false,
   "tien_manh": "USD",
   "tien_yeu": "NZD"
@@ -15,35 +15,35 @@
  "suc_manh": [
   {
    "tien": "USD",
-   "phan_tram": 0.29
+   "phan_tram": 0.52
   },
   {
    "tien": "JPY",
-   "phan_tram": 0.12
+   "phan_tram": 0.26
   },
   {
    "tien": "CAD",
-   "phan_tram": 0.05
+   "phan_tram": 0.1
   },
   {
    "tien": "EUR",
-   "phan_tram": 0.01
-  },
-  {
-   "tien": "GBP",
-   "phan_tram": -0.01
+   "phan_tram": -0.04
   },
   {
    "tien": "AUD",
-   "phan_tram": -0.09
+   "phan_tram": -0.18
+  },
+  {
+   "tien": "GBP",
+   "phan_tram": -0.18
   },
   {
    "tien": "CHF",
-   "phan_tram": -0.15
+   "phan_tram": -0.22
   },
   {
    "tien": "NZD",
-   "phan_tram": -0.21
+   "phan_tram": -0.26
   }
  ],
  "dat": [],
@@ -52,31 +52,31 @@
   {
    "cap": "NZD/USD",
    "huong": "BÁN",
-   "chenh": 0.5,
-   "du_nguong": false,
+   "chenh": 0.78,
+   "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "USD 20:30, NZD 04:45"
   },
   {
    "cap": "USD/CHF",
    "huong": "MUA",
-   "chenh": 0.43,
-   "du_nguong": false,
+   "chenh": 0.74,
+   "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "USD 20:30"
   },
   {
-   "cap": "AUD/USD",
+   "cap": "GBP/USD",
    "huong": "BÁN",
-   "chenh": 0.38,
-   "du_nguong": false,
+   "chenh": 0.7,
+   "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "USD 20:30"
   },
   {
    "cap": "NZD/JPY",
    "huong": "BÁN",
-   "chenh": 0.33,
+   "chenh": 0.52,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "NZD 04:45"
@@ -84,7 +84,7 @@
   {
    "cap": "NZD/CAD",
    "huong": "BÁN",
-   "chenh": 0.26,
+   "chenh": 0.36,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "NZD 04:45"
@@ -103,7 +103,7 @@
    "ten": "Chỉ số giá tiêu dùng (lạm phát) (so với cùng kỳ năm trước)",
    "du_bao": "3.7%",
    "ky_truoc": "3.6%",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "20:30",
