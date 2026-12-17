@@ -1,5 +1,5 @@
 {
- "cap_nhat": "09:05 17/12/2026",
+ "cap_nhat": "12:05 17/12/2026",
  "nen_4_gio_dong": "09:00 17/12",
  "ma_nen": 1797472800,
  "so_cap_doc_duoc": 28,
@@ -10,32 +10,28 @@
   "manh_dat": false,
   "yeu_dat": false,
   "tien_manh": "AUD",
-  "tien_yeu": "USD"
+  "tien_yeu": "CHF"
  },
  "suc_manh": [
   {
    "tien": "AUD",
-   "phan_tram": 0.27
+   "phan_tram": 0.19
   },
   {
    "tien": "EUR",
-   "phan_tram": 0.03
-  },
-  {
-   "tien": "GBP",
-   "phan_tram": 0.0
+   "phan_tram": 0.05
   },
   {
    "tien": "CAD",
-   "phan_tram": -0.0
+   "phan_tram": 0.04
   },
   {
-   "tien": "CHF",
-   "phan_tram": -0.06
+   "tien": "GBP",
+   "phan_tram": 0.04
   },
   {
    "tien": "NZD",
-   "phan_tram": -0.07
+   "phan_tram": -0.06
   },
   {
    "tien": "JPY",
@@ -43,6 +39,10 @@
   },
   {
    "tien": "USD",
+   "phan_tram": -0.08
+  },
+  {
+   "tien": "CHF",
    "phan_tram": -0.1
   }
  ],
@@ -50,41 +50,40 @@
  "loai": [],
  "theo_doi": [
   {
+   "cap": "AUD/CHF",
+   "huong": "MUA",
+   "chenh": 0.29,
+   "du_nguong": false,
+   "trang_thai": "quét đáy"
+  },
+  {
    "cap": "AUD/USD",
    "huong": "MUA",
-   "chenh": 0.37,
+   "chenh": 0.27,
    "du_nguong": false,
    "trang_thai": "sao mai"
   },
   {
    "cap": "AUD/JPY",
    "huong": "MUA",
-   "chenh": 0.35,
+   "chenh": 0.27,
    "du_nguong": false,
    "trang_thai": "sao mai + quét đáy + ba nến trong tăng"
   },
   {
-   "cap": "AUD/NZD",
+   "cap": "EUR/CHF",
    "huong": "MUA",
-   "chenh": 0.34,
+   "chenh": 0.15,
    "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "EUR/USD",
-   "huong": "MUA",
-   "chenh": 0.13,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều",
+   "trang_thai": "búa + xuyên đâm + quét đáy",
    "tin": "EUR 20:15, EUR 20:45"
   },
   {
-   "cap": "GBP/USD",
+   "cap": "CAD/CHF",
    "huong": "MUA",
-   "chenh": 0.1,
+   "chenh": 0.14,
    "du_nguong": false,
-   "trang_thai": "xuyên đâm",
-   "tin": "GBP 19:00"
+   "trang_thai": "Chưa có mô hình đảo chiều"
   }
  ],
  "canh_bao": [],
