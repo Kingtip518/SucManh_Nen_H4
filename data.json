@@ -1,5 +1,5 @@
 {
- "cap_nhat": "13:05 17/12/2026",
+ "cap_nhat": "16:05 17/12/2026",
  "nen_4_gio_dong": "13:00 17/12",
  "ma_nen": 1797487200,
  "so_cap_doc_duoc": 28,
@@ -10,80 +10,80 @@
   "manh_dat": false,
   "yeu_dat": false,
   "tien_manh": "AUD",
-  "tien_yeu": "JPY"
+  "tien_yeu": "NZD"
  },
  "suc_manh": [
   {
    "tien": "AUD",
-   "phan_tram": 0.22
+   "phan_tram": 0.27
   },
   {
    "tien": "EUR",
-   "phan_tram": 0.05
+   "phan_tram": 0.15
   },
   {
    "tien": "GBP",
+   "phan_tram": 0.06
+  },
+  {
+   "tien": "CHF",
    "phan_tram": 0.03
   },
   {
    "tien": "CAD",
-   "phan_tram": 0.03
-  },
-  {
-   "tien": "CHF",
-   "phan_tram": -0.07
-  },
-  {
-   "tien": "NZD",
-   "phan_tram": -0.08
-  },
-  {
-   "tien": "USD",
-   "phan_tram": -0.09
+   "phan_tram": 0.01
   },
   {
    "tien": "JPY",
-   "phan_tram": -0.1
+   "phan_tram": -0.16
+  },
+  {
+   "tien": "USD",
+   "phan_tram": -0.17
+  },
+  {
+   "tien": "NZD",
+   "phan_tram": -0.21
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "AUD/JPY",
-   "huong": "MUA",
-   "chenh": 0.32,
-   "du_nguong": false,
-   "trang_thai": "sao mai + quét đáy + ba nến trong tăng"
-  },
-  {
-   "cap": "AUD/USD",
-   "huong": "MUA",
-   "chenh": 0.31,
-   "du_nguong": false,
-   "trang_thai": "sao mai"
-  },
-  {
    "cap": "AUD/NZD",
    "huong": "MUA",
-   "chenh": 0.3,
+   "chenh": 0.48,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "EUR/JPY",
+   "cap": "AUD/USD",
    "huong": "MUA",
-   "chenh": 0.15,
+   "chenh": 0.44,
    "du_nguong": false,
-   "trang_thai": "nhấn chìm tăng + quét đáy",
+   "trang_thai": "sao mai"
+  },
+  {
+   "cap": "AUD/JPY",
+   "huong": "MUA",
+   "chenh": 0.43,
+   "du_nguong": false,
+   "trang_thai": "sao mai + quét đáy + ba nến trong tăng"
+  },
+  {
+   "cap": "EUR/NZD",
+   "huong": "MUA",
+   "chenh": 0.36,
+   "du_nguong": false,
+   "trang_thai": "nhấn chìm tăng",
    "tin": "EUR 20:15, EUR 20:45"
   },
   {
-   "cap": "GBP/JPY",
+   "cap": "GBP/NZD",
    "huong": "MUA",
-   "chenh": 0.13,
+   "chenh": 0.27,
    "du_nguong": false,
-   "trang_thai": "búa + quét đáy + phá giả nến mẹ",
+   "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "GBP 19:00"
   }
  ],
