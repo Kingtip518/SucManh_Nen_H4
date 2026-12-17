@@ -1,89 +1,89 @@
 {
- "cap_nhat": "05:05 17/12/2026",
+ "cap_nhat": "08:05 17/12/2026",
  "nen_4_gio_dong": "05:00 17/12",
  "ma_nen": 1797458400,
  "so_cap_doc_duoc": 28,
- "cach_do": "cả ngày hôm trước",
+ "cach_do": "từ giá mở cửa ngày",
  "nguong": {
   "manh": 0.3,
   "yeu": -0.3,
-  "manh_dat": true,
-  "yeu_dat": true,
-  "tien_manh": "USD",
-  "tien_yeu": "NZD"
+  "manh_dat": false,
+  "yeu_dat": false,
+  "tien_manh": "AUD",
+  "tien_yeu": "USD"
  },
  "suc_manh": [
   {
-   "tien": "USD",
-   "phan_tram": 0.67
-  },
-  {
-   "tien": "JPY",
-   "phan_tram": 0.42
-  },
-  {
-   "tien": "CAD",
-   "phan_tram": 0.17
-  },
-  {
-   "tien": "CHF",
-   "phan_tram": -0.1
-  },
-  {
-   "tien": "GBP",
-   "phan_tram": -0.15
-  },
-  {
    "tien": "AUD",
-   "phan_tram": -0.22
+   "phan_tram": 0.21
   },
   {
    "tien": "EUR",
-   "phan_tram": -0.39
+   "phan_tram": -0.01
+  },
+  {
+   "tien": "CAD",
+   "phan_tram": -0.01
+  },
+  {
+   "tien": "JPY",
+   "phan_tram": -0.02
   },
   {
    "tien": "NZD",
-   "phan_tram": -0.4
+   "phan_tram": -0.03
+  },
+  {
+   "tien": "CHF",
+   "phan_tram": -0.04
+  },
+  {
+   "tien": "GBP",
+   "phan_tram": -0.04
+  },
+  {
+   "tien": "USD",
+   "phan_tram": -0.06
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "EUR/USD",
+   "cap": "AUD/USD",
+   "huong": "MUA",
+   "chenh": 0.27,
+   "du_nguong": false,
+   "trang_thai": "đáy nhíp + quét đáy"
+  },
+  {
+   "cap": "GBP/AUD",
    "huong": "BÁN",
-   "chenh": 1.06,
-   "du_nguong": true,
+   "chenh": 0.25,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều",
+   "tin": "GBP 19:00"
+  },
+  {
+   "cap": "AUD/CHF",
+   "huong": "MUA",
+   "chenh": 0.25,
+   "du_nguong": false,
+   "trang_thai": "búa + quét đáy"
+  },
+  {
+   "cap": "EUR/USD",
+   "huong": "MUA",
+   "chenh": 0.05,
+   "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "EUR 20:15, EUR 20:45"
   },
   {
-   "cap": "NZD/USD",
+   "cap": "USD/CAD",
    "huong": "BÁN",
-   "chenh": 1.06,
-   "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "AUD/USD",
-   "huong": "BÁN",
-   "chenh": 0.89,
-   "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "AUD 07:30"
-  },
-  {
-   "cap": "NZD/JPY",
-   "huong": "BÁN",
-   "chenh": 0.82,
-   "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "NZD/CAD",
-   "huong": "BÁN",
-   "chenh": 0.56,
-   "du_nguong": true,
+   "chenh": 0.05,
+   "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
  ],
@@ -100,7 +100,7 @@
    "ten": "Thay đổi số việc làm",
    "du_bao": "21.5K",
    "ky_truoc": "-43.5K",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "07:30",
@@ -108,7 +108,7 @@
    "ten": "Tỷ lệ thất nghiệp",
    "du_bao": "4.9%",
    "ky_truoc": "4.9%",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "19:00",
