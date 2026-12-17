@@ -1,7 +1,7 @@
 {
- "cap_nhat": "12:05 17/12/2026",
- "nen_4_gio_dong": "09:00 17/12",
- "ma_nen": 1797472800,
+ "cap_nhat": "13:05 17/12/2026",
+ "nen_4_gio_dong": "13:00 17/12",
+ "ma_nen": 1797487200,
  "so_cap_doc_duoc": 28,
  "cach_do": "từ giá mở cửa ngày",
  "nguong": {
@@ -10,39 +10,39 @@
   "manh_dat": false,
   "yeu_dat": false,
   "tien_manh": "AUD",
-  "tien_yeu": "CHF"
+  "tien_yeu": "JPY"
  },
  "suc_manh": [
   {
    "tien": "AUD",
-   "phan_tram": 0.19
+   "phan_tram": 0.22
   },
   {
    "tien": "EUR",
    "phan_tram": 0.05
   },
   {
-   "tien": "CAD",
-   "phan_tram": 0.04
+   "tien": "GBP",
+   "phan_tram": 0.03
   },
   {
-   "tien": "GBP",
-   "phan_tram": 0.04
+   "tien": "CAD",
+   "phan_tram": 0.03
+  },
+  {
+   "tien": "CHF",
+   "phan_tram": -0.07
   },
   {
    "tien": "NZD",
-   "phan_tram": -0.06
-  },
-  {
-   "tien": "JPY",
    "phan_tram": -0.08
   },
   {
    "tien": "USD",
-   "phan_tram": -0.08
+   "phan_tram": -0.09
   },
   {
-   "tien": "CHF",
+   "tien": "JPY",
    "phan_tram": -0.1
   }
  ],
@@ -50,40 +50,41 @@
  "loai": [],
  "theo_doi": [
   {
-   "cap": "AUD/CHF",
-   "huong": "MUA",
-   "chenh": 0.29,
-   "du_nguong": false,
-   "trang_thai": "quét đáy"
-  },
-  {
-   "cap": "AUD/USD",
-   "huong": "MUA",
-   "chenh": 0.27,
-   "du_nguong": false,
-   "trang_thai": "sao mai"
-  },
-  {
    "cap": "AUD/JPY",
    "huong": "MUA",
-   "chenh": 0.27,
+   "chenh": 0.32,
    "du_nguong": false,
    "trang_thai": "sao mai + quét đáy + ba nến trong tăng"
   },
   {
-   "cap": "EUR/CHF",
+   "cap": "AUD/USD",
+   "huong": "MUA",
+   "chenh": 0.31,
+   "du_nguong": false,
+   "trang_thai": "sao mai"
+  },
+  {
+   "cap": "AUD/NZD",
+   "huong": "MUA",
+   "chenh": 0.3,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "EUR/JPY",
    "huong": "MUA",
    "chenh": 0.15,
    "du_nguong": false,
-   "trang_thai": "búa + xuyên đâm + quét đáy",
+   "trang_thai": "nhấn chìm tăng + quét đáy",
    "tin": "EUR 20:15, EUR 20:45"
   },
   {
-   "cap": "CAD/CHF",
+   "cap": "GBP/JPY",
    "huong": "MUA",
-   "chenh": 0.14,
+   "chenh": 0.13,
    "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
+   "trang_thai": "búa + quét đáy + phá giả nến mẹ",
+   "tin": "GBP 19:00"
   }
  ],
  "canh_bao": [],
