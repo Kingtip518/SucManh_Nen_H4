@@ -1,5 +1,5 @@
 {
- "cap_nhat": "21:05 21/12/2026",
+ "cap_nhat": "00:05 22/12/2026",
  "nen_4_gio_dong": "21:00 21/12",
  "ma_nen": 1797861600,
  "so_cap_doc_duoc": 28,
@@ -10,39 +10,39 @@
   "manh_dat": false,
   "yeu_dat": false,
   "tien_manh": "AUD",
-  "tien_yeu": "JPY"
+  "tien_yeu": "GBP"
  },
  "suc_manh": [
   {
    "tien": "AUD",
-   "phan_tram": 0.21
-  },
-  {
-   "tien": "EUR",
-   "phan_tram": 0.18
-  },
-  {
-   "tien": "CHF",
-   "phan_tram": 0.1
-  },
-  {
-   "tien": "NZD",
-   "phan_tram": 0.02
+   "phan_tram": 0.24
   },
   {
    "tien": "CAD",
-   "phan_tram": -0.05
+   "phan_tram": 0.11
   },
   {
-   "tien": "GBP",
-   "phan_tram": -0.05
+   "tien": "CHF",
+   "phan_tram": 0.09
   },
   {
-   "tien": "USD",
-   "phan_tram": -0.19
+   "tien": "EUR",
+   "phan_tram": 0.02
+  },
+  {
+   "tien": "NZD",
+   "phan_tram": 0.0
   },
   {
    "tien": "JPY",
+   "phan_tram": -0.11
+  },
+  {
+   "tien": "USD",
+   "phan_tram": -0.14
+  },
+  {
+   "tien": "GBP",
    "phan_tram": -0.21
   }
  ],
@@ -50,37 +50,37 @@
  "loai": [],
  "theo_doi": [
   {
-   "cap": "AUD/JPY",
-   "huong": "MUA",
-   "chenh": 0.42,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "EUR/JPY",
-   "huong": "MUA",
-   "chenh": 0.4,
+   "cap": "GBP/AUD",
+   "huong": "BÁN",
+   "chenh": 0.45,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "AUD/USD",
    "huong": "MUA",
-   "chenh": 0.4,
+   "chenh": 0.39,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "CHF/JPY",
+   "cap": "AUD/JPY",
    "huong": "MUA",
-   "chenh": 0.31,
+   "chenh": 0.35,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "GBP/AUD",
+   "cap": "GBP/CAD",
    "huong": "BÁN",
-   "chenh": 0.26,
+   "chenh": 0.32,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "GBP/CHF",
+   "huong": "BÁN",
+   "chenh": 0.3,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
