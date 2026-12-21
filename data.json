@@ -1,5 +1,5 @@
 {
- "cap_nhat": "09:51 21/12/2026",
+ "cap_nhat": "12:05 21/12/2026",
  "nen_4_gio_dong": "09:00 21/12",
  "ma_nen": 1797818400,
  "so_cap_doc_duoc": 28,
@@ -10,77 +10,77 @@
   "manh_dat": false,
   "yeu_dat": false,
   "tien_manh": "AUD",
-  "tien_yeu": "JPY"
+  "tien_yeu": "GBP"
  },
  "suc_manh": [
   {
    "tien": "AUD",
-   "phan_tram": 0.13
+   "phan_tram": 0.14
   },
   {
    "tien": "CAD",
-   "phan_tram": 0.07
-  },
-  {
-   "tien": "NZD",
-   "phan_tram": 0.03
+   "phan_tram": 0.09
   },
   {
    "tien": "CHF",
-   "phan_tram": 0.01
-  },
-  {
-   "tien": "EUR",
-   "phan_tram": -0.03
+   "phan_tram": 0.06
   },
   {
    "tien": "USD",
-   "phan_tram": -0.05
+   "phan_tram": -0.01
   },
   {
-   "tien": "GBP",
+   "tien": "EUR",
+   "phan_tram": -0.02
+  },
+  {
+   "tien": "NZD",
    "phan_tram": -0.07
   },
   {
    "tien": "JPY",
    "phan_tram": -0.09
+  },
+  {
+   "tien": "GBP",
+   "phan_tram": -0.1
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "AUD/JPY",
-   "huong": "MUA",
-   "chenh": 0.22,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
    "cap": "GBP/AUD",
    "huong": "BÁN",
-   "chenh": 0.2,
+   "chenh": 0.24,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "AUD/USD",
+   "cap": "AUD/JPY",
    "huong": "MUA",
-   "chenh": 0.18,
+   "chenh": 0.23,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "CAD/JPY",
+   "cap": "AUD/NZD",
    "huong": "MUA",
+   "chenh": 0.21,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "GBP/CAD",
+   "huong": "BÁN",
+   "chenh": 0.19,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "GBP/CHF",
+   "huong": "BÁN",
    "chenh": 0.16,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "NZD/JPY",
-   "huong": "MUA",
-   "chenh": 0.13,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
