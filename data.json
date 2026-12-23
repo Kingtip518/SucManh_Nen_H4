@@ -1,93 +1,88 @@
 {
- "cap_nhat": "20:05 23/12/2026",
- "nen_4_gio_dong": "17:00 23/12",
- "ma_nen": 1798020000,
+ "cap_nhat": "21:05 23/12/2026",
+ "nen_4_gio_dong": "21:00 23/12",
+ "ma_nen": 1798034400,
  "so_cap_doc_duoc": 28,
  "cach_do": "từ giá mở cửa ngày",
  "nguong": {
   "manh": 0.3,
   "yeu": -0.3,
-  "manh_dat": false,
+  "manh_dat": true,
   "yeu_dat": false,
   "tien_manh": "USD",
-  "tien_yeu": "CAD"
+  "tien_yeu": "GBP"
  },
  "suc_manh": [
   {
    "tien": "USD",
-   "phan_tram": 0.2
+   "phan_tram": 0.31
   },
   {
    "tien": "JPY",
-   "phan_tram": 0.07
-  },
-  {
-   "tien": "AUD",
-   "phan_tram": 0.05
+   "phan_tram": 0.1
   },
   {
    "tien": "CHF",
-   "phan_tram": 0.01
-  },
-  {
-   "tien": "EUR",
-   "phan_tram": -0.03
-  },
-  {
-   "tien": "GBP",
-   "phan_tram": -0.07
-  },
-  {
-   "tien": "NZD",
-   "phan_tram": -0.11
+   "phan_tram": 0.04
   },
   {
    "tien": "CAD",
-   "phan_tram": -0.12
+   "phan_tram": -0.06
+  },
+  {
+   "tien": "AUD",
+   "phan_tram": -0.06
+  },
+  {
+   "tien": "EUR",
+   "phan_tram": -0.06
+  },
+  {
+   "tien": "NZD",
+   "phan_tram": -0.13
+  },
+  {
+   "tien": "GBP",
+   "phan_tram": -0.14
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "USD/CAD",
-   "huong": "MUA",
-   "chenh": 0.32,
-   "du_nguong": false,
-   "trang_thai": "nhấn chìm tăng",
-   "tin": "CAD 20:30, USD 20:30"
+   "cap": "GBP/USD",
+   "huong": "BÁN",
+   "chenh": 0.44,
+   "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "NZD/USD",
    "huong": "BÁN",
-   "chenh": 0.31,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "USD 20:30"
+   "chenh": 0.43,
+   "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "GBP/USD",
+   "cap": "EUR/USD",
    "huong": "BÁN",
-   "chenh": 0.27,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "USD 20:30"
+   "chenh": 0.37,
+   "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "CAD/JPY",
+   "cap": "GBP/JPY",
    "huong": "BÁN",
-   "chenh": 0.19,
+   "chenh": 0.24,
    "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "CAD 20:30"
+   "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "AUD/CAD",
-   "huong": "MUA",
+   "cap": "GBP/CHF",
+   "huong": "BÁN",
    "chenh": 0.17,
    "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "CAD 20:30"
+   "trang_thai": "Chưa có mô hình đảo chiều"
   }
  ],
  "canh_bao": [],
@@ -103,7 +98,7 @@
    "ten": "Tăng trưởng kinh tế (GDP) (so với tháng trước)",
    "du_bao": "0.2%",
    "ky_truoc": "-0.3%",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "20:30",
@@ -111,7 +106,7 @@
    "ten": "Lạm phát chi tiêu cá nhân lõi (so với tháng trước)",
    "du_bao": "0.2%",
    "ky_truoc": "0.3%",
-   "da_ra": false
+   "da_ra": true
   },
   {
    "gio": "20:30",
@@ -119,7 +114,7 @@
    "ten": "Tăng trưởng kinh tế (GDP) (so với quý trước)",
    "du_bao": "4.3%",
    "ky_truoc": "4.3%",
-   "da_ra": false
+   "da_ra": true
   }
  ]
 }
