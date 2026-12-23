@@ -1,5 +1,5 @@
 {
- "cap_nhat": "13:05 23/12/2026",
+ "cap_nhat": "16:05 23/12/2026",
  "nen_4_gio_dong": "13:00 23/12",
  "ma_nen": 1798005600,
  "so_cap_doc_duoc": 28,
@@ -15,35 +15,35 @@
  "suc_manh": [
   {
    "tien": "USD",
-   "phan_tram": 0.23
-  },
-  {
-   "tien": "JPY",
-   "phan_tram": 0.13
-  },
-  {
-   "tien": "CAD",
-   "phan_tram": 0.05
-  },
-  {
-   "tien": "CHF",
-   "phan_tram": 0.01
-  },
-  {
-   "tien": "AUD",
-   "phan_tram": -0.03
+   "phan_tram": 0.15
   },
   {
    "tien": "EUR",
-   "phan_tram": -0.04
+   "phan_tram": 0.04
+  },
+  {
+   "tien": "AUD",
+   "phan_tram": 0.03
   },
   {
    "tien": "GBP",
-   "phan_tram": -0.08
+   "phan_tram": 0.02
+  },
+  {
+   "tien": "JPY",
+   "phan_tram": 0.0
+  },
+  {
+   "tien": "CHF",
+   "phan_tram": -0.01
+  },
+  {
+   "tien": "CAD",
+   "phan_tram": -0.04
   },
   {
    "tien": "NZD",
-   "phan_tram": -0.27
+   "phan_tram": -0.2
   }
  ],
  "dat": [],
@@ -52,38 +52,37 @@
   {
    "cap": "NZD/USD",
    "huong": "BÁN",
-   "chenh": 0.5,
+   "chenh": 0.34,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "USD 20:30"
   },
   {
-   "cap": "NZD/JPY",
-   "huong": "BÁN",
-   "chenh": 0.4,
+   "cap": "EUR/NZD",
+   "huong": "MUA",
+   "chenh": 0.24,
    "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
+   "trang_thai": "nhấn chìm tăng"
   },
   {
-   "cap": "NZD/CAD",
-   "huong": "BÁN",
-   "chenh": 0.32,
+   "cap": "AUD/NZD",
+   "huong": "MUA",
+   "chenh": 0.23,
    "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "CAD 20:30"
+   "trang_thai": "quét đáy + phá giả nến mẹ"
   },
   {
-   "cap": "GBP/USD",
-   "huong": "BÁN",
-   "chenh": 0.31,
+   "cap": "USD/CAD",
+   "huong": "MUA",
+   "chenh": 0.18,
    "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "USD 20:30"
+   "trang_thai": "nhấn chìm tăng",
+   "tin": "CAD 20:30, USD 20:30"
   },
   {
-   "cap": "EUR/USD",
-   "huong": "BÁN",
-   "chenh": 0.27,
+   "cap": "USD/CHF",
+   "huong": "MUA",
+   "chenh": 0.15,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "USD 20:30"
