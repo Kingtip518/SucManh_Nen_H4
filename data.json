@@ -1,7 +1,7 @@
 {
- "cap_nhat": "16:05 23/12/2026",
- "nen_4_gio_dong": "13:00 23/12",
- "ma_nen": 1798005600,
+ "cap_nhat": "17:05 23/12/2026",
+ "nen_4_gio_dong": "17:00 23/12",
+ "ma_nen": 1798020000,
  "so_cap_doc_duoc": 28,
  "cach_do": "từ giá mở cửa ngày",
  "nguong": {
@@ -15,35 +15,35 @@
  "suc_manh": [
   {
    "tien": "USD",
-   "phan_tram": 0.15
-  },
-  {
-   "tien": "EUR",
-   "phan_tram": 0.04
-  },
-  {
-   "tien": "AUD",
-   "phan_tram": 0.03
-  },
-  {
-   "tien": "GBP",
-   "phan_tram": 0.02
+   "phan_tram": 0.18
   },
   {
    "tien": "JPY",
-   "phan_tram": 0.0
+   "phan_tram": 0.05
   },
   {
    "tien": "CHF",
-   "phan_tram": -0.01
+   "phan_tram": 0.03
+  },
+  {
+   "tien": "EUR",
+   "phan_tram": 0.02
   },
   {
    "tien": "CAD",
+   "phan_tram": -0.01
+  },
+  {
+   "tien": "AUD",
+   "phan_tram": -0.01
+  },
+  {
+   "tien": "GBP",
    "phan_tram": -0.04
   },
   {
    "tien": "NZD",
-   "phan_tram": -0.2
+   "phan_tram": -0.23
   }
  ],
  "dat": [],
@@ -52,37 +52,37 @@
   {
    "cap": "NZD/USD",
    "huong": "BÁN",
-   "chenh": 0.34,
+   "chenh": 0.41,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "USD 20:30"
   },
   {
-   "cap": "EUR/NZD",
-   "huong": "MUA",
-   "chenh": 0.24,
+   "cap": "NZD/JPY",
+   "huong": "BÁN",
+   "chenh": 0.27,
    "du_nguong": false,
-   "trang_thai": "nhấn chìm tăng"
+   "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "AUD/NZD",
-   "huong": "MUA",
-   "chenh": 0.23,
+   "cap": "NZD/CHF",
+   "huong": "BÁN",
+   "chenh": 0.26,
    "du_nguong": false,
-   "trang_thai": "quét đáy + phá giả nến mẹ"
+   "trang_thai": "sao băng"
   },
   {
-   "cap": "USD/CAD",
-   "huong": "MUA",
-   "chenh": 0.18,
+   "cap": "GBP/USD",
+   "huong": "BÁN",
+   "chenh": 0.22,
    "du_nguong": false,
-   "trang_thai": "nhấn chìm tăng",
-   "tin": "CAD 20:30, USD 20:30"
+   "trang_thai": "Chưa có mô hình đảo chiều",
+   "tin": "USD 20:30"
   },
   {
-   "cap": "USD/CHF",
-   "huong": "MUA",
-   "chenh": 0.15,
+   "cap": "AUD/USD",
+   "huong": "BÁN",
+   "chenh": 0.19,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều",
    "tin": "USD 20:30"
