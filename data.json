@@ -1,5 +1,5 @@
 {
- "cap_nhat": "09:05 24/12/2026",
+ "cap_nhat": "12:05 24/12/2026",
  "nen_4_gio_dong": "09:00 24/12",
  "ma_nen": 1798077600,
  "so_cap_doc_duoc": 28,
@@ -9,52 +9,59 @@
   "yeu": -0.3,
   "manh_dat": false,
   "yeu_dat": false,
-  "tien_manh": "GBP",
-  "tien_yeu": "USD"
+  "tien_manh": "AUD",
+  "tien_yeu": "JPY"
  },
  "suc_manh": [
   {
+   "tien": "AUD",
+   "phan_tram": 0.15
+  },
+  {
    "tien": "GBP",
-   "phan_tram": 0.12
+   "phan_tram": 0.07
   },
   {
    "tien": "EUR",
-   "phan_tram": 0.06
-  },
-  {
-   "tien": "CHF",
    "phan_tram": 0.03
   },
   {
-   "tien": "AUD",
-   "phan_tram": 0.01
+   "tien": "NZD",
+   "phan_tram": 0.02
   },
   {
-   "tien": "NZD",
+   "tien": "CHF",
    "phan_tram": 0.0
   },
   {
    "tien": "CAD",
-   "phan_tram": -0.03
-  },
-  {
-   "tien": "JPY",
-   "phan_tram": -0.09
+   "phan_tram": -0.04
   },
   {
    "tien": "USD",
-   "phan_tram": -0.11
+   "phan_tram": -0.09
+  },
+  {
+   "tien": "JPY",
+   "phan_tram": -0.14
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "GBP/USD",
+   "cap": "AUD/JPY",
    "huong": "MUA",
-   "chenh": 0.23,
+   "chenh": 0.29,
    "du_nguong": false,
-   "trang_thai": "sao mai"
+   "trang_thai": "búa + quét đáy"
+  },
+  {
+   "cap": "AUD/USD",
+   "huong": "MUA",
+   "chenh": 0.24,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "GBP/JPY",
@@ -64,25 +71,18 @@
    "trang_thai": "búa + quét đáy"
   },
   {
-   "cap": "EUR/USD",
+   "cap": "AUD/CAD",
+   "huong": "MUA",
+   "chenh": 0.19,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "EUR/JPY",
    "huong": "MUA",
    "chenh": 0.17,
    "du_nguong": false,
-   "trang_thai": "sao mai"
-  },
-  {
-   "cap": "GBP/CAD",
-   "huong": "MUA",
-   "chenh": 0.15,
-   "du_nguong": false,
-   "trang_thai": "sao mai + quét đáy + ba nến trong tăng"
-  },
-  {
-   "cap": "USD/CHF",
-   "huong": "BÁN",
-   "chenh": 0.14,
-   "du_nguong": false,
-   "trang_thai": "nhấn chìm giảm + quét đỉnh"
+   "trang_thai": "búa + sao mai + quét đáy"
   }
  ],
  "canh_bao": [],
@@ -93,7 +93,7 @@
  },
  "tin_cao": [
   {
-   "gio": "08:05",
+   "gio": "10:44",
    "tien": "JPY",
    "ten": "Thống đốc Ngân hàng Nhật Ueda phát biểu",
    "du_bao": "",
