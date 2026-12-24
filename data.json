@@ -1,86 +1,86 @@
 {
- "cap_nhat": "05:05 24/12/2026",
+ "cap_nhat": "08:05 24/12/2026",
  "nen_4_gio_dong": "05:00 24/12",
  "ma_nen": 1798063200,
  "so_cap_doc_duoc": 28,
- "cach_do": "cả ngày hôm trước",
+ "cach_do": "từ giá mở cửa ngày",
  "nguong": {
   "manh": 0.3,
   "yeu": -0.3,
   "manh_dat": false,
   "yeu_dat": false,
-  "tien_manh": "AUD",
-  "tien_yeu": "GBP"
+  "tien_manh": "CHF",
+  "tien_yeu": "USD"
  },
  "suc_manh": [
   {
-   "tien": "AUD",
-   "phan_tram": 0.18
-  },
-  {
-   "tien": "USD",
-   "phan_tram": 0.15
-  },
-  {
    "tien": "CHF",
-   "phan_tram": 0.11
+   "phan_tram": 0.04
   },
   {
-   "tien": "JPY",
-   "phan_tram": 0.0
+   "tien": "AUD",
+   "phan_tram": 0.03
   },
   {
    "tien": "CAD",
-   "phan_tram": -0.02
-  },
-  {
-   "tien": "NZD",
-   "phan_tram": -0.08
-  },
-  {
-   "tien": "EUR",
-   "phan_tram": -0.14
+   "phan_tram": 0.02
   },
   {
    "tien": "GBP",
-   "phan_tram": -0.21
+   "phan_tram": 0.0
+  },
+  {
+   "tien": "NZD",
+   "phan_tram": -0.01
+  },
+  {
+   "tien": "EUR",
+   "phan_tram": -0.01
+  },
+  {
+   "tien": "JPY",
+   "phan_tram": -0.03
+  },
+  {
+   "tien": "USD",
+   "phan_tram": -0.04
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "GBP/AUD",
-   "huong": "BÁN",
-   "chenh": 0.39,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "GBP/USD",
-   "huong": "BÁN",
-   "chenh": 0.36,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "GBP/CHF",
-   "huong": "BÁN",
-   "chenh": 0.32,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "EUR/AUD",
-   "huong": "BÁN",
-   "chenh": 0.31,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "AUD/NZD",
+   "cap": "AUD/USD",
    "huong": "MUA",
-   "chenh": 0.25,
+   "chenh": 0.07,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "USD/CHF",
+   "huong": "BÁN",
+   "chenh": 0.07,
+   "du_nguong": false,
+   "trang_thai": "nhấn chìm giảm + quét đỉnh"
+  },
+  {
+   "cap": "CHF/JPY",
+   "huong": "MUA",
+   "chenh": 0.07,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "USD/CAD",
+   "huong": "BÁN",
+   "chenh": 0.06,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "EUR/CHF",
+   "huong": "BÁN",
+   "chenh": 0.04,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
@@ -98,7 +98,7 @@
    "ten": "Thống đốc Ngân hàng Nhật Ueda phát biểu",
    "du_bao": "",
    "ky_truoc": "",
-   "da_ra": false
+   "da_ra": true
   }
  ]
 }
