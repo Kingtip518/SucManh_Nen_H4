@@ -1,5 +1,5 @@
 {
- "cap_nhat": "21:05 29/12/2026",
+ "cap_nhat": "00:05 30/12/2026",
  "nen_4_gio_dong": "21:00 29/12",
  "ma_nen": 1798552800,
  "so_cap_doc_duoc": 28,
@@ -9,78 +9,78 @@
   "yeu": -0.3,
   "manh_dat": false,
   "yeu_dat": false,
-  "tien_manh": "GBP",
+  "tien_manh": "USD",
   "tien_yeu": "CAD"
  },
  "suc_manh": [
   {
-   "tien": "GBP",
-   "phan_tram": 0.22
-  },
-  {
-   "tien": "EUR",
-   "phan_tram": 0.1
-  },
-  {
-   "tien": "AUD",
-   "phan_tram": 0.05
-  },
-  {
    "tien": "USD",
-   "phan_tram": 0.02
-  },
-  {
-   "tien": "CHF",
-   "phan_tram": -0.05
+   "phan_tram": 0.23
   },
   {
    "tien": "JPY",
+   "phan_tram": 0.17
+  },
+  {
+   "tien": "AUD",
+   "phan_tram": 0.06
+  },
+  {
+   "tien": "GBP",
    "phan_tram": -0.05
   },
   {
    "tien": "NZD",
+   "phan_tram": -0.07
+  },
+  {
+   "tien": "EUR",
    "phan_tram": -0.1
   },
   {
+   "tien": "CHF",
+   "phan_tram": -0.12
+  },
+  {
    "tien": "CAD",
-   "phan_tram": -0.19
+   "phan_tram": -0.13
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "GBP/CAD",
+   "cap": "USD/CAD",
    "huong": "MUA",
-   "chenh": 0.41,
+   "chenh": 0.35,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "GBP/NZD",
+   "cap": "USD/CHF",
    "huong": "MUA",
+   "chenh": 0.34,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "EUR/USD",
+   "huong": "BÁN",
    "chenh": 0.33,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "EUR/CAD",
-   "huong": "MUA",
-   "chenh": 0.29,
+   "cap": "CAD/JPY",
+   "huong": "BÁN",
+   "chenh": 0.3,
    "du_nguong": false,
-   "trang_thai": "búa"
-  },
-  {
-   "cap": "GBP/JPY",
-   "huong": "MUA",
-   "chenh": 0.28,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
+   "trang_thai": "nhấn chìm giảm"
   },
   {
    "cap": "AUD/CAD",
    "huong": "MUA",
-   "chenh": 0.24,
+   "chenh": 0.19,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
