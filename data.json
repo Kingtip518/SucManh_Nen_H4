@@ -1,5 +1,5 @@
 {
- "cap_nhat": "01:05 30/12/2026",
+ "cap_nhat": "04:05 30/12/2026",
  "nen_4_gio_dong": "01:00 30/12",
  "ma_nen": 1798567200,
  "so_cap_doc_duoc": 28,
@@ -10,77 +10,77 @@
   "manh_dat": false,
   "yeu_dat": false,
   "tien_manh": "USD",
-  "tien_yeu": "CHF"
+  "tien_yeu": "CAD"
  },
  "suc_manh": [
   {
    "tien": "USD",
-   "phan_tram": 0.25
+   "phan_tram": 0.29
   },
   {
    "tien": "JPY",
-   "phan_tram": 0.19
+   "phan_tram": 0.22
   },
   {
    "tien": "AUD",
-   "phan_tram": 0.1
+   "phan_tram": 0.05
+  },
+  {
+   "tien": "GBP",
+   "phan_tram": -0.05
   },
   {
    "tien": "NZD",
    "phan_tram": -0.06
   },
   {
-   "tien": "GBP",
-   "phan_tram": -0.1
-  },
-  {
-   "tien": "CAD",
-   "phan_tram": -0.12
-  },
-  {
    "tien": "EUR",
-   "phan_tram": -0.12
+   "phan_tram": -0.14
   },
   {
    "tien": "CHF",
-   "phan_tram": -0.14
+   "phan_tram": -0.15
+  },
+  {
+   "tien": "CAD",
+   "phan_tram": -0.16
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "USD/CHF",
+   "cap": "USD/CAD",
    "huong": "MUA",
-   "chenh": 0.39,
+   "chenh": 0.46,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "EUR/USD",
    "huong": "BÁN",
-   "chenh": 0.37,
+   "chenh": 0.44,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "USD/CAD",
+   "cap": "USD/CHF",
    "huong": "MUA",
-   "chenh": 0.36,
+   "chenh": 0.44,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "CHF/JPY",
+   "cap": "CAD/JPY",
    "huong": "BÁN",
-   "chenh": 0.33,
+   "chenh": 0.38,
    "du_nguong": false,
    "trang_thai": "nhấn chìm giảm"
   },
   {
-   "cap": "AUD/CHF",
+   "cap": "AUD/CAD",
    "huong": "MUA",
-   "chenh": 0.24,
+   "chenh": 0.21,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
