@@ -1,7 +1,7 @@
 {
- "cap_nhat": "16:05 29/12/2026",
- "nen_4_gio_dong": "13:00 29/12",
- "ma_nen": 1798524000,
+ "cap_nhat": "17:05 29/12/2026",
+ "nen_4_gio_dong": "17:00 29/12",
+ "ma_nen": 1798538400,
  "so_cap_doc_duoc": 28,
  "cach_do": "từ giá mở cửa ngày",
  "nguong": {
@@ -9,78 +9,78 @@
   "yeu": -0.3,
   "manh_dat": false,
   "yeu_dat": false,
-  "tien_manh": "NZD",
-  "tien_yeu": "CAD"
+  "tien_manh": "AUD",
+  "tien_yeu": "JPY"
  },
  "suc_manh": [
   {
-   "tien": "NZD",
+   "tien": "AUD",
    "phan_tram": 0.18
   },
   {
-   "tien": "AUD",
-   "phan_tram": 0.15
-  },
-  {
    "tien": "GBP",
-   "phan_tram": 0.15
+   "phan_tram": 0.11
   },
   {
-   "tien": "EUR",
-   "phan_tram": -0.01
-  },
-  {
-   "tien": "CHF",
-   "phan_tram": -0.01
+   "tien": "NZD",
+   "phan_tram": 0.04
   },
   {
    "tien": "USD",
-   "phan_tram": -0.12
+   "phan_tram": -0.03
   },
   {
-   "tien": "JPY",
-   "phan_tram": -0.16
+   "tien": "CHF",
+   "phan_tram": -0.03
+  },
+  {
+   "tien": "EUR",
+   "phan_tram": -0.04
   },
   {
    "tien": "CAD",
-   "phan_tram": -0.18
+   "phan_tram": -0.1
+  },
+  {
+   "tien": "JPY",
+   "phan_tram": -0.13
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "NZD/CAD",
+   "cap": "AUD/JPY",
    "huong": "MUA",
-   "chenh": 0.36,
+   "chenh": 0.31,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "GBP/CAD",
-   "huong": "MUA",
-   "chenh": 0.33,
-   "du_nguong": false,
-   "trang_thai": "nhấn chìm tăng + quét đáy"
-  },
-  {
    "cap": "AUD/CAD",
    "huong": "MUA",
-   "chenh": 0.33,
+   "chenh": 0.28,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "GBP/JPY",
+   "huong": "MUA",
+   "chenh": 0.24,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "EUR/AUD",
+   "huong": "BÁN",
+   "chenh": 0.22,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "NZD/JPY",
    "huong": "MUA",
-   "chenh": 0.33,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "NZD/USD",
-   "huong": "MUA",
-   "chenh": 0.3,
+   "chenh": 0.17,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
