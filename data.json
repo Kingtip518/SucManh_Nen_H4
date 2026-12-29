@@ -1,5 +1,5 @@
 {
- "cap_nhat": "09:05 29/12/2026",
+ "cap_nhat": "12:05 29/12/2026",
  "nen_4_gio_dong": "09:00 29/12",
  "ma_nen": 1798509600,
  "so_cap_doc_duoc": 28,
@@ -10,39 +10,39 @@
   "manh_dat": false,
   "yeu_dat": false,
   "tien_manh": "GBP",
-  "tien_yeu": "JPY"
+  "tien_yeu": "CAD"
  },
  "suc_manh": [
   {
    "tien": "GBP",
-   "phan_tram": 0.09
+   "phan_tram": 0.12
+  },
+  {
+   "tien": "USD",
+   "phan_tram": 0.01
   },
   {
    "tien": "EUR",
-   "phan_tram": 0.06
-  },
-  {
-   "tien": "NZD",
-   "phan_tram": 0.02
-  },
-  {
-   "tien": "CHF",
    "phan_tram": 0.01
+  },
+  {
+   "tien": "JPY",
+   "phan_tram": -0.01
   },
   {
    "tien": "AUD",
    "phan_tram": -0.01
   },
   {
-   "tien": "USD",
+   "tien": "NZD",
+   "phan_tram": -0.01
+  },
+  {
+   "tien": "CHF",
    "phan_tram": -0.04
   },
   {
    "tien": "CAD",
-   "phan_tram": -0.06
-  },
-  {
-   "tien": "JPY",
    "phan_tram": -0.07
   }
  ],
@@ -50,39 +50,39 @@
  "loai": [],
  "theo_doi": [
   {
-   "cap": "GBP/JPY",
+   "cap": "GBP/CAD",
+   "huong": "MUA",
+   "chenh": 0.19,
+   "du_nguong": false,
+   "trang_thai": "nhấn chìm tăng + quét đáy"
+  },
+  {
+   "cap": "GBP/CHF",
    "huong": "MUA",
    "chenh": 0.16,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "GBP/CAD",
-   "huong": "MUA",
-   "chenh": 0.15,
-   "du_nguong": false,
-   "trang_thai": "nhấn chìm tăng + quét đáy"
-  },
-  {
-   "cap": "EUR/JPY",
+   "cap": "GBP/NZD",
    "huong": "MUA",
    "chenh": 0.13,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "GBP/USD",
-   "huong": "MUA",
-   "chenh": 0.13,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "NZD/JPY",
+   "cap": "USD/CAD",
    "huong": "MUA",
    "chenh": 0.09,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "EUR/CAD",
+   "huong": "MUA",
+   "chenh": 0.08,
+   "du_nguong": false,
+   "trang_thai": "xuyên đâm + quét đáy + phá giả nến mẹ"
   }
  ],
  "canh_bao": [],
