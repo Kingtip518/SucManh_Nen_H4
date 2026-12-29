@@ -1,7 +1,7 @@
 {
- "cap_nhat": "12:05 29/12/2026",
- "nen_4_gio_dong": "09:00 29/12",
- "ma_nen": 1798509600,
+ "cap_nhat": "13:05 29/12/2026",
+ "nen_4_gio_dong": "13:00 29/12",
+ "ma_nen": 1798524000,
  "so_cap_doc_duoc": 28,
  "cach_do": "từ giá mở cửa ngày",
  "nguong": {
@@ -15,23 +15,19 @@
  "suc_manh": [
   {
    "tien": "GBP",
-   "phan_tram": 0.12
-  },
-  {
-   "tien": "USD",
-   "phan_tram": 0.01
+   "phan_tram": 0.11
   },
   {
    "tien": "EUR",
-   "phan_tram": 0.01
-  },
-  {
-   "tien": "JPY",
-   "phan_tram": -0.01
+   "phan_tram": 0.03
   },
   {
    "tien": "AUD",
-   "phan_tram": -0.01
+   "phan_tram": 0.02
+  },
+  {
+   "tien": "USD",
+   "phan_tram": 0.02
   },
   {
    "tien": "NZD",
@@ -40,6 +36,10 @@
   {
    "tien": "CHF",
    "phan_tram": -0.04
+  },
+  {
+   "tien": "JPY",
+   "phan_tram": -0.06
   },
   {
    "tien": "CAD",
@@ -52,37 +52,37 @@
   {
    "cap": "GBP/CAD",
    "huong": "MUA",
-   "chenh": 0.19,
+   "chenh": 0.17,
    "du_nguong": false,
    "trang_thai": "nhấn chìm tăng + quét đáy"
   },
   {
+   "cap": "GBP/JPY",
+   "huong": "MUA",
+   "chenh": 0.17,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
    "cap": "GBP/CHF",
    "huong": "MUA",
-   "chenh": 0.16,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "GBP/NZD",
-   "huong": "MUA",
-   "chenh": 0.13,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "USD/CAD",
-   "huong": "MUA",
-   "chenh": 0.09,
+   "chenh": 0.15,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "EUR/CAD",
    "huong": "MUA",
-   "chenh": 0.08,
+   "chenh": 0.09,
    "du_nguong": false,
-   "trang_thai": "xuyên đâm + quét đáy + phá giả nến mẹ"
+   "trang_thai": "búa"
+  },
+  {
+   "cap": "AUD/CAD",
+   "huong": "MUA",
+   "chenh": 0.09,
+   "du_nguong": false,
+   "trang_thai": "Chưa có mô hình đảo chiều"
   }
  ],
  "canh_bao": [],
