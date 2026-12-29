@@ -1,5 +1,5 @@
 {
- "cap_nhat": "17:05 29/12/2026",
+ "cap_nhat": "20:05 29/12/2026",
  "nen_4_gio_dong": "17:00 29/12",
  "ma_nen": 1798538400,
  "so_cap_doc_duoc": 28,
@@ -9,76 +9,76 @@
   "yeu": -0.3,
   "manh_dat": false,
   "yeu_dat": false,
-  "tien_manh": "AUD",
-  "tien_yeu": "JPY"
+  "tien_manh": "GBP",
+  "tien_yeu": "NZD"
  },
  "suc_manh": [
   {
-   "tien": "AUD",
-   "phan_tram": 0.18
-  },
-  {
    "tien": "GBP",
-   "phan_tram": 0.11
-  },
-  {
-   "tien": "NZD",
-   "phan_tram": 0.04
+   "phan_tram": 0.21
   },
   {
    "tien": "USD",
-   "phan_tram": -0.03
+   "phan_tram": 0.07
   },
   {
-   "tien": "CHF",
-   "phan_tram": -0.03
+   "tien": "AUD",
+   "phan_tram": 0.05
   },
   {
    "tien": "EUR",
-   "phan_tram": -0.04
-  },
-  {
-   "tien": "CAD",
-   "phan_tram": -0.1
+   "phan_tram": 0.03
   },
   {
    "tien": "JPY",
-   "phan_tram": -0.13
+   "phan_tram": -0.02
+  },
+  {
+   "tien": "CHF",
+   "phan_tram": -0.09
+  },
+  {
+   "tien": "CAD",
+   "phan_tram": -0.12
+  },
+  {
+   "tien": "NZD",
+   "phan_tram": -0.12
   }
  ],
  "dat": [],
  "loai": [],
  "theo_doi": [
   {
-   "cap": "AUD/JPY",
+   "cap": "GBP/NZD",
    "huong": "MUA",
-   "chenh": 0.31,
+   "chenh": 0.33,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "AUD/CAD",
+   "cap": "GBP/CAD",
    "huong": "MUA",
-   "chenh": 0.28,
+   "chenh": 0.33,
+   "du_nguong": false,
+   "trang_thai": "nhấn chìm tăng + quét đáy"
+  },
+  {
+   "cap": "GBP/CHF",
+   "huong": "MUA",
+   "chenh": 0.3,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "GBP/JPY",
-   "huong": "MUA",
-   "chenh": 0.24,
-   "du_nguong": false,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "EUR/AUD",
+   "cap": "NZD/USD",
    "huong": "BÁN",
-   "chenh": 0.22,
+   "chenh": 0.19,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "NZD/JPY",
+   "cap": "AUD/NZD",
    "huong": "MUA",
    "chenh": 0.17,
    "du_nguong": false,
