@@ -1,5 +1,5 @@
 {
- "cap_nhat": "01:05 31/12/2026",
+ "cap_nhat": "04:05 31/12/2026",
  "nen_4_gio_dong": "01:00 31/12",
  "ma_nen": 1798653600,
  "so_cap_doc_duoc": 28,
@@ -15,35 +15,35 @@
  "suc_manh": [
   {
    "tien": "JPY",
-   "phan_tram": 0.34
+   "phan_tram": 0.38
   },
   {
    "tien": "USD",
-   "phan_tram": 0.15
-  },
-  {
-   "tien": "CHF",
-   "phan_tram": 0.03
+   "phan_tram": 0.2
   },
   {
    "tien": "CAD",
-   "phan_tram": 0.0
+   "phan_tram": 0.04
   },
   {
-   "tien": "NZD",
-   "phan_tram": -0.06
+   "tien": "CHF",
+   "phan_tram": 0.04
   },
   {
    "tien": "GBP",
-   "phan_tram": -0.07
-  },
-  {
-   "tien": "EUR",
    "phan_tram": -0.08
   },
   {
+   "tien": "EUR",
+   "phan_tram": -0.1
+  },
+  {
+   "tien": "NZD",
+   "phan_tram": -0.18
+  },
+  {
    "tien": "AUD",
-   "phan_tram": -0.3
+   "phan_tram": -0.31
   }
  ],
  "dat": [],
@@ -52,36 +52,35 @@
   {
    "cap": "AUD/JPY",
    "huong": "BÁN",
-   "chenh": 0.64,
+   "chenh": 0.69,
+   "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "NZD/JPY",
+   "huong": "BÁN",
+   "chenh": 0.56,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "AUD/USD",
    "huong": "BÁN",
-   "chenh": 0.46,
+   "chenh": 0.5,
    "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều",
-   "tin": "USD 02:00"
+   "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "EUR/JPY",
    "huong": "BÁN",
-   "chenh": 0.42,
+   "chenh": 0.48,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
-   "cap": "GBP/JPY",
+   "cap": "AUD/CAD",
    "huong": "BÁN",
-   "chenh": 0.4,
-   "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "AUD/CHF",
-   "huong": "BÁN",
-   "chenh": 0.33,
+   "chenh": 0.35,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
@@ -99,7 +98,7 @@
    "ten": "Biên bản cuộc họp lãi suất",
    "du_bao": "",
    "ky_truoc": "",
-   "da_ra": false
+   "da_ra": true
   }
  ]
 }
