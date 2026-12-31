@@ -1,5 +1,5 @@
 {
- "cap_nhat": "01:05 01/01/2027",
+ "cap_nhat": "04:05 01/01/2027",
  "nen_4_gio_dong": "01:00 01/01",
  "ma_nen": 1798740000,
  "so_cap_doc_duoc": 28,
@@ -15,35 +15,35 @@
  "suc_manh": [
   {
    "tien": "AUD",
-   "phan_tram": 0.41
+   "phan_tram": 0.44
   },
   {
    "tien": "USD",
-   "phan_tram": 0.3
-  },
-  {
-   "tien": "CAD",
-   "phan_tram": 0.11
+   "phan_tram": 0.39
   },
   {
    "tien": "GBP",
-   "phan_tram": 0.07
+   "phan_tram": 0.09
+  },
+  {
+   "tien": "CAD",
+   "phan_tram": 0.06
   },
   {
    "tien": "JPY",
-   "phan_tram": -0.04
-  },
-  {
-   "tien": "NZD",
-   "phan_tram": -0.16
+   "phan_tram": -0.05
   },
   {
    "tien": "EUR",
    "phan_tram": -0.22
   },
   {
+   "tien": "NZD",
+   "phan_tram": -0.23
+  },
+  {
    "tien": "CHF",
-   "phan_tram": -0.47
+   "phan_tram": -0.48
   }
  ],
  "dat": [
@@ -54,8 +54,8 @@
    "huong": "MUA",
    "mo_hinh": "búa",
    "gio_nen": "17:00 31/12",
-   "chenh": 0.89,
-   "gia": 0.56597,
+   "chenh": 0.93,
+   "gia": 0.56617,
    "cat_lo": 0.5603,
    "muc_tieu": 0.56721,
    "loi_lo": 0.2,
@@ -372,14 +372,15 @@
     [
      1798754400,
      0.56601,
-     0.5661,
+     0.5664,
      0.56522,
-     0.56597
+     0.56617
     ]
    ],
    "chi_so_mh": 41,
    "so_le": 5,
-   "so_nen_mh": 1
+   "so_nen_mh": 1,
+   "h1": "Nhấn chìm tăng khung 1 giờ (nến đóng 21:00 31/12)"
   }
  ],
  "loai": [],
@@ -387,35 +388,35 @@
   {
    "cap": "AUD/CHF",
    "huong": "MUA",
-   "chenh": 0.89,
+   "chenh": 0.93,
    "du_nguong": true,
    "trang_thai": "búa"
   },
   {
    "cap": "USD/CHF",
    "huong": "MUA",
-   "chenh": 0.77,
-   "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "EUR/AUD",
-   "huong": "BÁN",
-   "chenh": 0.63,
-   "du_nguong": true,
-   "trang_thai": "Chưa có mô hình đảo chiều"
-  },
-  {
-   "cap": "CAD/CHF",
-   "huong": "MUA",
-   "chenh": 0.58,
+   "chenh": 0.87,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
   {
    "cap": "AUD/NZD",
    "huong": "MUA",
-   "chenh": 0.57,
+   "chenh": 0.68,
+   "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "EUR/AUD",
+   "huong": "BÁN",
+   "chenh": 0.66,
+   "du_nguong": true,
+   "trang_thai": "Chưa có mô hình đảo chiều"
+  },
+  {
+   "cap": "GBP/CHF",
+   "huong": "MUA",
+   "chenh": 0.58,
    "du_nguong": true,
    "trang_thai": "Chưa có mô hình đảo chiều"
   }
