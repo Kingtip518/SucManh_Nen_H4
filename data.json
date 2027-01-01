@@ -1,5 +1,5 @@
 {
- "cap_nhat": "17:05 01/01/2027",
+ "cap_nhat": "20:05 01/01/2027",
  "nen_4_gio_dong": "17:00 01/01",
  "ma_nen": 1798797600,
  "so_cap_doc_duoc": 28,
@@ -31,7 +31,7 @@
   },
   {
    "tien": "AUD",
-   "phan_tram": 0.01
+   "phan_tram": 0.0
   },
   {
    "tien": "USD",
@@ -73,7 +73,7 @@
   {
    "cap": "EUR/CHF",
    "huong": "MUA",
-   "chenh": 0.08,
+   "chenh": 0.09,
    "du_nguong": false,
    "trang_thai": "Chưa có mô hình đảo chiều"
   },
